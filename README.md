@@ -237,17 +237,6 @@ streamlit run app.py
 2. Connect at share.streamlit.io
 3. Deploy in one click
 
-### Docker
-```dockerfile
-FROM python:3.11-slim
-WORKDIR /app
-COPY requirements.txt .
-RUN pip install -r requirements.txt
-COPY . .
-EXPOSE 8501
-CMD ["streamlit", "run", "app.py"]
-```
-
 ### Traditional Server
 ```bash
 pip install -r requirements.txt
@@ -315,39 +304,11 @@ streamlit run app.py --server.port 8502
 - **lxml Tutorial:** https://lxml.de/tutorial.html
 - **Python Packaging:** https://packaging.python.org/
 
-## 💡 Design Decisions
-
-### Why Python over Next.js?
-1. **Native XSD validation** - lxml just works, no workarounds
-2. **Better Excel libraries** - pandas is industry standard
-3. **Simpler codebase** - ~500 lines vs 2000+
-4. **Appropriate tool** - Data processing, not web app
-5. **Faster to build** - 2-3 hours vs 6+ hours
-
-### Why Streamlit over Flask/Django?
-1. **Purpose-built for data apps**
-2. **Minimal boilerplate**
-3. **Great default UI**
-4. **Easy deployment**
-5. **Fast development**
-
 ### Code Structure
 - **Modular design** - Each file has single responsibility
 - **Clear separation** - Parsing, generation, validation separate
 - **Error handling** - Comprehensive error types and messages
 - **Type hints** - Better code documentation
-
-## 🌟 Advantages Over Next.js Solution
-
-| Feature | Python/Streamlit | Next.js |
-|---------|-----------------|---------|
-| Lines of Code | ~500 | ~2000 |
-| XSD Validation | Native (lxml) | Workarounds needed |
-| Excel Parsing | pandas (robust) | SheetJS (limited) |
-| Development Time | 2-3 hours | 6+ hours |
-| Appropriate Tool | ✅ Yes | ❌ Overkill |
-| Maintenance | Easy | More complex |
-| Dependencies | 4 | 15+ |
 
 ## 📋 Acceptance Criteria Checklist
 
@@ -361,33 +322,6 @@ streamlit run app.py --server.port 8502
 | Download XML | ✅ | Streamlit download_button |
 | Documentation | ✅ | This README |
 | Git-ready | ✅ | .gitignore included |
-
-## 🎉 What Makes This Solution Great
-
-✨ **Pragmatic** - Uses the right tool for the job  
-✨ **Clean** - Simple, readable code  
-✨ **Robust** - Native XSD validation  
-✨ **Fast** - Quick to build and run  
-✨ **Maintainable** - Easy to understand and extend  
-✨ **Professional** - Production-ready error handling  
-
-## 📞 Support
-
-For questions about the code:
-1. Check this README
-2. Review inline code comments
-3. Test with sample files
-4. Check Streamlit logs in terminal
-
-## 🔄 Future Enhancements
-
-Potential improvements:
-- Batch processing (multiple files)
-- Template configuration
-- History of generations
-- Export to database
-- API endpoint version
-- Advanced validation rules
 
 ## 📝 Git Repository Setup
 

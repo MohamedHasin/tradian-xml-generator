@@ -38,7 +38,7 @@ st.markdown("""
     .success-box {
         padding: 1rem;
         border-left: 5px solid #28a745;
-        background-color: #d4edda;
+        background-color: #0fbd39;
         border-radius: 5px;
         margin: 1rem 0;
     }
