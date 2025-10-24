@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Awmds>
+  <General_segment>
+    <General_segment_id>
+      <Customs_office_code>00MP</Customs_office_code>
+      <Voyage_number>V33/2025</Voyage_number>
+      <Date_of_departure>2025-10-10</Date_of_departure>
+      <Date_of_arrival>2025-12-07</Date_of_arrival>
+    </General_segment_id>
+    <Totals_segment>
+      <Total_number_of_bols>1</Total_number_of_bols>
+      <Total_number_of_packages>3</Total_number_of_packages>
+      <Total_number_of_containers>0</Total_number_of_containers>
+      <Total_gross_mass>432</Total_gross_mass>
+    </Totals_segment>
+    <Transport_information>
+      <Carrier>
+        <Carrier_code/>
+        <Carrier_name/>
+        <Carrier_address/>
+      </Carrier>
+      <Shipping_Agent>
+        <Shipping_Agent_code/>
+        <Shipping_Agent_name/>
+      </Shipping_Agent>
+      <Mode_of_transport_code>1</Mode_of_transport_code>
+      <Identity_of_transporter/>
+      <Nationality_of_transporter_code>IN</Nationality_of_transporter_code>
+    </Transport_information>
+    <Load_unload_place>
+      <Place_of_departure_code>INTUT</Place_of_departure_code>
+      <Place_of_destination_code>MVMLE</Place_of_destination_code>
+    </Load_unload_place>
+    <Tonnage>
+      <Tonnage_net_weight>0</Tonnage_net_weight>
+      <Tonnage_gross_weight>0</Tonnage_gross_weight>
+    </Tonnage>
+  </General_segment>
+  <Bol_segment>
+    <Bol_id>
+      <Bol_reference>BL12345</Bol_reference>
+      <Line_number>1</Line_number>
+      <Bol_nature>23</Bol_nature>
+      <Bol_type_code>BB</Bol_type_code>
+      <Master_bol_ref_number/>
+      <Unique_carrier_reference/>
+    </Bol_id>
+    <Load_unload_place>
+      <Port_of_origin_code>IN</Port_of_origin_code>
+      <Original_port_of_loading_code>INTUT</Original_port_of_loading_code>
+      <Place_of_delivery_code>MVMLE</Place_of_delivery_code>
+      <Place_of_ultimate_destination_code>MVMLE</Place_of_ultimate_destination_code>
+      <Place_of_loading_code>INTUT</Place_of_loading_code>
+      <Place_of_unloading_code>MVMLE</Place_of_unloading_code>
+    </Load_unload_place>
+    <Traders_segment>
+      <Exporter>
+        <Exporter_code/>
+        <Exporter_name>Sample Shipper Name</Exporter_name>
+        <Exporter_address>Sample Shipper Address</Exporter_address>
+      </Exporter>
+      <FreightForwarder>
+        <FFName/>
+        <FFId/>
+      </FreightForwarder>
+      <Notify>
+        <Notify_code/>
+        <Notify_name>Sample Notify Name</Notify_name>
+        <Notify_address>Sample Notify Address</Notify_address>
+      </Notify>
+      <Consignee>
+        <Consignee_name>Sample Consignee</Consignee_name>
+        <Consignee_address>Sample Consignee Address</Consignee_address>
+      </Consignee>
+    </Traders_segment>
+    <Goods_segment>
+      <Quantity>54</Quantity>
+      <Quantity_type_code>CRT</Quantity_type_code>
+      <Number_of_packages>3</Number_of_packages>
+      <Package_type_code>JB</Package_type_code>
+      <Gross_mass>432</Gross_mass>
+      <Shipping_marks>Annlee</Shipping_marks>
+      <Goods_description>Pineapple</Goods_description>
+      <Volume_in_cubic_meters>1.566</Volume_in_cubic_meters>
+      <Num_of_ctn_for_this_bol>0</Num_of_ctn_for_this_bol>
+    </Goods_segment>
+    <Value_segment/>
+  </Bol_segment>
+</Awmds>
