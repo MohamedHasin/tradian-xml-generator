@@ -2,16 +2,6 @@
 
 A streamlined Python application that converts Excel manifest data to AWMDS-format XML with full XSD validation.
 
-## ✨ Why Python/Streamlit?
-
-This solution uses Python instead of Next.js because:
-- **Better suited for data processing tasks**
-- **Native XSD validation** via lxml (no workarounds needed)
-- **Simpler, cleaner codebase** (~500 lines vs 2000+)
-- **Faster development** (2-3 hours vs 6+ hours)
-- **More appropriate tool for the task** - this is a data transformation utility, not a web app
-- **Pandas for robust Excel handling** - more mature than JavaScript libraries
-
 ## 🚀 Quick Start (2 minutes)
 
 ### Prerequisites
